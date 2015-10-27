@@ -23,9 +23,9 @@ If these requirements are not fulfilled the WebPanel will not work.
 ### Installation
 Run the following commands in the CLI
 
-`cd %installdir%
-git clone https://github.com/SourceMod-Store/WebPanel-Core.git .
-curl -sS https://getcomposer.org/installer | php`
+> cd %installdir%
+> git clone https://github.com/SourceMod-Store/WebPanel-Core.git .
+> curl -sS https://getcomposer.org/installer | php
 
 Copy the .env.example to the .env file
 
@@ -40,9 +40,9 @@ Edit the .env file to match your environment
 
 Run the following commands in the CLI
 
-`php composer.phar install
-php artisan key:generate
-php artisan migrate`
+> php composer.phar install
+> php artisan key:generate
+> php artisan migrate
 
 I recommend to setup a sub-domain that points to the public dir of the WebPanel
 
