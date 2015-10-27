@@ -55,4 +55,7 @@ Once you have done that the installation is finished and you can start using the
 Open the URL of your WebPanel and click on "Proceed to the Admin Interface"
 
 Login with admin@admin.com and password
+
+# Running a Docker Image
+I havnt finished that tutorial
     
