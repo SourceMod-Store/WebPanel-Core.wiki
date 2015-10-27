@@ -56,6 +56,19 @@ Open the URL of your WebPanel and click on "Proceed to the Admin Interface"
 
 Login with admin@admin.com and password
 
+## Updating the WebPanel
+
+To update the WebPanel you have to run the following commands:
+
+> cd %installdir%
+
+> git clone
+
+> php composer.phar update
+
+> php artisan migrate
+
+Once you have executed these commands you have updated the WebPanel and the database
 # Running a Docker Image
 I havnt finished that tutorial
     
