@@ -64,7 +64,7 @@ To update the WebPanel you have to run the following commands:
 
 > git clone
 
-> php composer.phar update
+> php composer.phar install
 
 > php artisan migrate
 
