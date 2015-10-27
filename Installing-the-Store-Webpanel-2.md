@@ -1,0 +1,44 @@
+# Intro
+There are multiple ways to install and use the Store WebPanel 2
+* Installation using the CLI
+* Running a Docker Image of the WebPanel
+
+### Generic Requirements
+These are the generic requirements, they are independent from the installation method and must be fulfilled.
+If these requirements are not fulfilled the WebPanel will not work.
+* PHP >= 5.5.9
+* OpenSSL PHP Extension
+* PDO PHP Extension
+* Mbstring PHP Extension
+* Tokenizer PHP Extension
+* Ability to point to root dir of the vhost to the public dir of the WebPanel
+* _preferred_ A subdomain only for the webpanel
+
+## Installation using the CLI
+### Requirements (in addition to the generic requirements)
+* A Windows or Linux Machine with CLI Access
+* _recommended_ git accessible via CLI
+* php accessible via CLI
+
+### Installation
+Run the following commands in the CLI
+    cd %installdir%
+    git clone https://github.com/SourceMod-Store/WebPanel-Core.git .
+    curl -sS https://getcomposer.org/installer | php
+Copy the .env.example to the .env file
+Edit the .env file to match your environment
+* Set APP_DEBUG to false (Doesn't show error messages to the users, set this to true if you run into problems)
+* Set the APP_URL to the URL that points to the public dir of the WebPanel
+* Change the DB_XX_PANEL settings to a database that exists and is accessible by the WebPanel
+* Change the DB_XX_STORE settings to a database that exists and is accessible by the WebPanel and the Store Plugin
+* Change the Mail settings to a existing mail server
+* Save the file
+Run the following commands in the CLI
+    php composer.phar install
+    php artisan key:generate
+    php artisan migrate
+I recommend to setup a sub-domain that points to the public dir of the WebPanel
+Once you have done that the installation is finished and you can start using the WebPanel
+Open the URL of your WebPanel and click on "Proceed to the Admin Interface"
+Login with admin@admin.com and password
+    
