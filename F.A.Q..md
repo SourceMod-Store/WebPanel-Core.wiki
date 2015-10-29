@@ -11,3 +11,11 @@ If you are stuck, there will be people that are happy to help you as long as you
 * If you are missing a feature or have found a bug, [create a feature request / bug report on GitHub](https://github.com/SourceMod-Store/WebPanel-Core/issues/new) **DO NOT USE GITHUB FOR INSTALLATION SUPPORT**
 * If you have problems setting up the WebPanel or have a generic usage question, ask in the [Allied Mods Store Forum](https://forums.alliedmods.net/forumdisplay.php?f=157) for help
 * If you want someone to setup the Webpanel for you, you can find a list with people who are able to setup the WebPanel at the [bottom of this page](https://forums.alliedmods.net/showpost.php?p=2357149&postcount=3). Some of those people might ask for something in return
+
+### I have been asked to add relevant error messages to my bug report / post on the AM Forum, how do I do that ?
+* First you have to enable Error Reporting by changing the following setting in your .env file: APP_DEBUG=true
+* With this setting enabled, you should get more meaningful error messages.
+
+* In addition you can find error logs in /storage/logs
+* Make sure to look at the correct time, because the server might be in a different time-zone than you are.
+* I would not recommend to post the entire log, because it might contain sensitive data.
