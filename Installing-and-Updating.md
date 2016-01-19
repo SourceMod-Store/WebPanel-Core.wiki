@@ -1,6 +1,7 @@
 # Intro
 There are multiple ways to install and use the Store WebPanel 2
 * Installation using the CLI
+* Installation without the CLI
 * Running a Docker Image of the WebPanel
 
 ### Generic Requirements
@@ -56,7 +57,7 @@ Open the URL of your WebPanel and click on "Proceed to the Admin Interface"
 
 Login with admin@admin.com and password
 
-## Updating the WebPanel
+### Updating the WebPanel with the cli
 
 To update the WebPanel you have to run the following commands:
 
@@ -67,6 +68,9 @@ To update the WebPanel you have to run the following commands:
 > php composer.phar install
 
 > php artisan migrate
+
+## Installation without the CLI
+
 
 Once you have executed these commands you have updated the WebPanel and the database
 # Running a Docker Image
