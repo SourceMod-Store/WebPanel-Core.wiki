@@ -19,3 +19,6 @@ If you are stuck, there will be people that are happy to help you as long as you
 * In addition you can find error logs in /storage/logs
 * Make sure to look at the correct time, because the server might be in a different time-zone than you are.
 * I would not recommend to post the entire log, because it might contain sensitive data.
+
+### I get the message "Whoops, looks like something went wrong." when opening the WebPanel.
+* Check the logs for any error messages (They are located in /storage/logs)
