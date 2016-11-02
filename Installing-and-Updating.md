@@ -75,7 +75,7 @@ Once you have executed these commands you have updated the WebPanel and the data
 It is possible to install the WebPanel without the CLI
 
 * Go to the [Release Page](https://github.com/SourceMod-Store/WebPanel-Core/releases) and download the package.zip for the release that you would like to use.
-* Upload the release.zip to your webserver
+* Upload the package.zip to your webserver
 * Unzip it (You can also unzip it before uploading, but then the upload will take much longer)
 * Point the http root dir to the /public folder or Setup a .htaccess file that redirects all request to public **and prevents access all other folders and the .env file**. Read [this](http://stackoverflow.com/questions/15499440/apache-rewrite-if-not-exists-in-public-open-as-public-index-php) and google, there are a lot of tutorials .(If you dont do that, everyone can get your db credentials)
 * Open http://Link-to-your-webpanel/installer
