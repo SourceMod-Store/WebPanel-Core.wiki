@@ -22,3 +22,10 @@ If you are stuck, there will be people that are happy to help you as long as you
 
 ### I get the message "Whoops, looks like something went wrong." when opening the WebPanel.
 * Check the logs for any error messages (They are located in /storage/logs)
+
+### I'm getting http error 500 when trying to go to the public folder.
+* Possible solution 1: on Ubuntu, type sudo a2enmod rewrite && sudo systemctl restart apache2
+* Possible solution 2: on Ubuntu as well, type sudo chown -R www-data:www-data <path/to/your/store/directory>
+
+### There is no installer folder, how to install the panel now?
+* There is actually no installer, if everything is set correctly, you should be able to go to the web panel immediately. Make sure to point your vhost to the public directory and the web panel should show up in your browser if there are no further issues. 
