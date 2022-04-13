@@ -29,4 +29,4 @@ If you are stuck, there will be people that are happy to help you as long as you
 * Note: make sure to omit <> out from the path to your store directory.
 
 ### There is no installer folder, how to install the panel now?
-* There is actually no installer, if everything is set correctly, you should be able to go to the web panel immediately. Make sure to point your vhost to the public directory and the web panel should show up in your browser if there are no further issues. 
+* There actually is an installer, but it doesn't have a directory. Make your website redirect automatically to the public folder, then manually type /installer in your browser to set everything up through the installer. If you cannot access the installer because of http error 500, then refer to the question above. 
