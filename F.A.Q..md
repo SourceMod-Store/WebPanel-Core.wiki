@@ -30,3 +30,6 @@ If you are stuck, there will be people that are happy to help you as long as you
 
 ### There is no installer folder, how to install the panel now?
 * There actually is an installer, but it doesn't have a directory. Make your website redirect automatically to the public folder, then manually type /installer in your browser to set everything up through the installer. If you cannot access the installer because of http error 500, then refer to the question above. 
+
+### I'm getting "ErrorException in ArrayInput.php line 138: Trying to access array offset on value of type int" after filling in the settings during the installer.
+* Downgrade your php version, it does not have to be systemwide. It's possible to downgrade the php version for just one site. This will keep compatibility with any other websites you might have, like sourcebans++. php5.6 - 7.3 should work. Do not go beyond php7.4.
