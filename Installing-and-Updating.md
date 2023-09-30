@@ -15,7 +15,7 @@ If these requirements are not fulfilled the WebPanel will not work.
 * Ability to point to root dir of the vhost to the public dir of the WebPanel
 * _preferred_ A subdomain only for the webpanel
 
-## Installation using the CLI
+## Installation using the CLI (Not recommended)
 ### Requirements (in addition to the generic requirements)
 * A Windows or Linux Machine with CLI Access
 * _recommended_ git accessible via CLI
@@ -71,7 +71,7 @@ To update the WebPanel you have to run the following commands:
 
 Once you have executed these commands you have updated the WebPanel and the database
 
-## Installation without the CLI
+## Installation without the CLI (Recommended)
 It is possible to install the WebPanel without the CLI
 
 * Go to the [Release Page](https://github.com/SourceMod-Store/WebPanel-Core/releases) and download the package.zip for the release that you would like to use.
