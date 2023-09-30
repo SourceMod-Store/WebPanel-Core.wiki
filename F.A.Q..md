@@ -24,8 +24,8 @@ If you are stuck, there will be people that are happy to help you as long as you
 * Check the logs for any error messages (They are located in /storage/logs)
 
 ### I'm getting http error 500 when trying to go to the public folder.
-* Possible solution 1: on Linux, type sudo a2enmod rewrite && sudo systemctl restart <your http web server such as nginx or apache2>
-* Possible solution 2: on Linux as well (might also work for other distro's), type sudo chown -R www-data:www-data <path/to/your/store/directory> && sudo systemctl restart <your http web server such as nginx or apache2>
+* Possible solution 1: on Linux, type sudo a2enmod rewrite && sudo systemctl restart apache2 (if you use apache2 as http webserver)
+* Possible solution 2: on Linux as well, type sudo chown -R www-data:www-data <path/to/your/store/directory> && sudo systemctl restart <your http web server such as nginx or apache2>
 * Possible solution 3: If you are planning on using the web installer, then download the package from the releases page. Do not download the repository (not recommended nowadays because this web panel is very outdated, and CLI installation will most likely not work for you.)
 * Note: make sure to omit <> out from the path to your store directory.
 
